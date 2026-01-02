@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<nav class="navbar">
+  <div class="logo">Will's Store</div>
+
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="listaplikasi.html">List Aplikasi</a></li>
+    <li><a href="https://wa.me/6285641267081" target="_blank">Contact</a></li>
+  </ul>
+
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<div class="header">
+  <h1>*admin berkata*</h1>
+  <p>
+    Yo, gue Will. Di Will's Store gue jual aplikasi premium, semua fitur unlocked,
+    bebas iklan, dan aman. Capek sama versi gratisan ribet?
+    Sini, hidup digital lu gue ringkesin.
+  </p>
+  <span>-- Will's Founder--</span>
+</div>
+
+<script>
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("navMenu");
+
+hamburger.onclick = () => {
+  hamburger.classList.toggle("active");
+  navMenu.classList.toggle("active");
+};
+</script>
+
+</body>
+</html>

@@ -1,0 +1,281 @@
+body {
+    background-color: darkgrey;
+    margin: 0;
+    text-align: center;
+    color: white;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #585858;
+  padding: 15px 40px;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.btn {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  background-attachment: fixed;
+  background-color: #585858;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.menu li a:hover {
+  color: #00ffcc;
+}
+
+.navbar {
+  position: fixed;       /* PENTING */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;         /* NAIKIN KE ATAS */
+}
+
+
+body {
+  padding-top: 60px;
+}
+
+.header {
+    text-align: center;
+    padding: 300px 70px;;
+    color:white;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: #000000;
+  transition: 0.3s;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("WhatsApp Image 2026-01-01 at 18.42.36.jpeg");
+  background-size: cover;        /* FULL layar */
+  background-position: center top;   /* fokus tengah */
+  background-repeat: no-repeat;
+  background-attachment: fixed;  /* efek keren pas scroll */
+  font-family: sans-serif;
+  
+}
+
+/* overlay biar teks kebaca */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: -1;
+}
+
+.content {
+  position: relative;
+  color: white;
+  padding: 40px;
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    position: fixed;     /* BUKAN absolute */
+    top: 60px;           /* tinggi navbar */
+    left: 0;
+    width: 100%;
+    z-index: 9998;
+  }
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px);
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.9);
+    z-index: 9998;
+  }
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 9999;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+}
+
+/* MENU DESKTOP */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 4px 0;
+  transition: 0.3s;
+}
+
+/* 📱 MODE HP */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.9);
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 0;
+
+    /* awalnya disembunyikan */
+    transform: translateY(-120%);
+    transition: 0.3s ease;
+  }
+
+  .nav-menu.active {
+    transform: translateY(0);
+  }
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.9);
+    transform: translateY(-120%);
+    transition: 0.3s ease;
+    z-index: 9998;
+  }
+
+  .nav-menu.active {
+    transform: translateY(0);
+  }
+}
+
+.price-box {
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+@media (max-width: 768px) {
+  h1 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .price-box {
+    max-width: 95%;
+    padding: 15px;
+  }
+
+  ul li {
+    font-size: 14px;
+  }
+}
+
+ul {
+  padding-left: 18px;
+}

@@ -1,0 +1,2 @@
+hamburger.classList.toggle("active");
+
